@@ -6,4 +6,9 @@ updates:
       interval: weekly
     cooldown:
       default-days: 3
-    open-pull-requests-limit: 3
+    open-pull-requests-limit: 1
+    groups:
+      weekly-dependencies:
+        applies-to: version-updates
+        patterns:
+          - '*'
